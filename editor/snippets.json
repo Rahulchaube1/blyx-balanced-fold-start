@@ -1,0 +1,12 @@
+{
+  "balanced_fold_start": {
+    "prefix": "balanced_fold_start",
+    "body": "balanced_fold_start(${1:rows}, ${2:folds}, ${3:fold})",
+    "description": "Balanced Fold Start \u00b7 Locate the start row of a balanced contiguous validation fold, giving extra rows to earlier folds. Fold count itself returns the end sentinel."
+  },
+  "Import balanced_fold_start": {
+    "prefix": "use_balanced_fold_start",
+    "body": "use vendor::balanced_fold_start::balanced_fold_start;",
+    "description": "Import the installed Balanced Fold Start module"
+  }
+}
