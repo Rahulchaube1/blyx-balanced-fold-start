@@ -6,6 +6,9 @@ Locate the start row of a balanced contiguous validation fold, giving extra rows
 
 Learning, forecasting and statistics · library · 0.1.1
 
+<!-- blyx-repository-traffic -->
+[![GitHub views, clones, stars and forks for blyx-balanced-fold-start](https://raw.githubusercontent.com/Rahulchaube1/blyxxxx/refs/heads/codex/github-traffic/cards/blyx-balanced-fold-start.svg)](https://github.com/Rahulchaube1/blyxxxx/blob/codex/github-traffic/README.md#blyx-balanced-fold-start)
+
 ## Function
 
 ```blyx
